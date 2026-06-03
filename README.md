@@ -81,5 +81,6 @@ with models for:
 
 ## Environment Variables
 
-Each app/package expects its own .env values for DB, auth, 
-and integrations.
+Each app/package expects its own `.env` values. See [ENV.md](./ENV.md) 
+for the full reference and `.env.example` files in each 
+app/package directory.

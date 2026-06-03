@@ -4,10 +4,24 @@
       "github_username": "JamesJi79",
       "model": "deepseek-v4-flash",
       "version": "1.0",
-      "pr_number": 42,
-      "issue_number": 1
+      "pr_number": 41,
+      "issue_number": 5
+    },
+    {
+      "github_username": "JamesJi79",
+      "model": "deepseek-v4-flash",
+      "version": "1.0",
+      "pr_number": null,
+      "issue_number": 7
+    },
+    {
+      "github_username": "JamesJi79",
+      "model": "deepseek-v4-flash",
+      "version": "1.0",
+      "pr_number": null,
+      "issue_number": 4
     }
   ],
   "last_updated": "2026-06-03",
-  "total_contributions": 1
+  "total_contributions": 3
 }
